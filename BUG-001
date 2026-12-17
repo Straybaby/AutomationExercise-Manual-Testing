@@ -1,0 +1,35 @@
+BUG-001 — Проходит регистрация с большее, чем 300 символами
+
+Environment: Chrome, Windows 11
+
+Severity: Medium
+
+Priority: Low
+
+Status: New
+
+Preconditions:
+
+Зайти на сайт https://automationexercise.com/products
+
+Steps to Reproduce:
+
+1. Открыть страницу регистрации
+
+2. Ввести имя длиной в 305 символов
+
+3. Ввести валидный email
+
+4. Нажать кнопку регистрации
+
+Expected Result:
+
+Система не дает завершить регистрацию, показывает ошибку "Некорректное имя"
+
+Actual Result:
+
+Аккаунт успешно создан, отображается подтверждение регистрации
+
+Attachments:
+
+Screenshot of the issue.
